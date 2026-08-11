@@ -1,0 +1,15 @@
+{
+  "_comment": "Replace these with real questions/answers about YOUR uploaded documents before running eval. expected_source should match the filename you uploaded.",
+  "test_cases": [
+    {
+      "question": "What is the main topic of the document?",
+      "expected_source": "example.pdf",
+      "expected_keywords": ["example", "topic"]
+    },
+    {
+      "question": "What are the key conclusions mentioned?",
+      "expected_source": "example.pdf",
+      "expected_keywords": ["conclusion"]
+    }
+  ]
+}

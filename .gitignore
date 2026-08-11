@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+venv/
+.venv/
+chroma_db/
+uploaded_docs/
+.streamlit/
+*.egg-info/
+.DS_Store
