@@ -9,11 +9,18 @@ interface. Answers are grounded in the actual document content — with
 page-level citations — instead of the model guessing from general knowledge.
 
 ## Why I built this
-[Write 2-3 sentences here: e.g. "I wanted to understand how RAG systems work
-under the hood rather than just calling a library, so I built the chunking,
-retrieval, and generation pipeline myself and paired it with Claude for
-the final answer. I also wanted to practice building something with the
-same rigor as a production service — tests, CI, Docker — not just a notebook."]
+I wanted to understand how RAG (Retrieval-Augmented Generation) systems actually
+work under the hood, rather than just calling a pre-built library and treating
+it as a black box. So I built the full pipeline myself — document chunking,
+embedding, vector search, and grounded generation with citations — and paired
+it with Claude for the final answer.
+
+I also wanted this project to reflect real engineering practice, not just a
+notebook that runs once. That's why it includes a full test suite (mocking
+external services like the vector database and the LLM API so tests run fast
+and don't need API keys), a CI pipeline that verifies the project on a clean
+machine on every push, and Docker packaging so it can be deployed anywhere
+with one command.
 
 ## Demo
 [Add a GIF or screenshot of the chat UI in action here — this matters more
